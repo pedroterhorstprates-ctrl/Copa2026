@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Copa do Mundo FIFA 2026</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+section{
+    scroll-margin-top:90px;
+}
+
+body{
+    background:#f4f6f8;
+    color:#222;
+    line-height:1.7;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(135deg,#006847,#00c853);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+/* BANNER */
+.banner-container{
+    text-align:center;
+    background:white;
+    padding:15px;
+}
+
+.banner{
+    width:100%;
+    max-width:1100px;
+    border-radius:20px;
+}
+
+/* MENU */
+nav{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:#004d2c;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+    padding:12px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    padding:8px 12px;
+    border-radius:8px;
+}
+
+nav a:hover{
+    background:#00c853;
+    color:black;
+}
+
+/* CONTAINER */
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:30px 0;
+}
+
+/* CARD */
+.card{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    margin-bottom:25px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+/* ESTÁDIOS */
+.estadio-item{
+    display:flex;
+    gap:15px;
+    align-items:center;
+    background:#fff;
+    padding:15px;
+    border-radius:15px;
+    margin-top:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.estadio-item img{
+    width:160px;
+    height:100px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+/* LIKE */
+.like-box{
+    display:flex;
+    gap:10px;
+    margin-top:10px;
+}
+
+.like-box button{
+    padding:8px 12px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.like-btn{
+    background:#00c853;
+    color:white;
+}
+
+.dislike-btn{
+    background:#e53935;
+    color:white;
+}
+
+/* FOOTER */
+footer{
+    background:#006847;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>⚽ Copa do Mundo FIFA 2026</h1>
+<p>Blog completo com estádios, jogos e curiosidades</p>
+</header>
+
+<div class="banner-container">
+<img src="Imagens/Blog/banner.png" class="banner">
+</div>
+
+<nav>
+<a href="#sobre">Sobre</a>
+<a href="#sede">Países-Sede</a>
+<a href="#estadios">Estádios</a>
+<a href="#selecoes">Seleções</a>
+<a href="#jogos">Jogos</a>
+</nav>
+
+<div class="container">
+
+<!-- SOBRE -->
+<section class="card" id="sobre">
+<h2>Sobre a Copa</h2>
+<p>A Copa do Mundo FIFA 2026 será histórica com 48 seleções e três países-sede: Canadá 🇨🇦, México 🇲🇽 e Estados Unidos 🇺🇸.</p>
+</section>
+
+<!-- SEDE -->
+<section class="card" id="sede">
+<h2>Países-Sede</h2>
+<img src="Imagens/Blog/bandeiras-sede.png" class="banner">
+<p>Primeira Copa da história organizada por três países simultaneamente.</p>
+</section>
+
+<!-- ESTÁDIOS -->
+<section class="card" id="estadios">
+
+<h2>Estádios da Copa do Mundo 2026</h2>
+
+<h3>🇨🇦 Canadá (2 estádios)</h3>
+
+<div class="estadio-item">
+<img src="Imagens/Estadios/Canadá/BC Place Vancouver – Vancouver.jpg">
+<div><h3>BC Place</h3><p>Vancouver</p></div>
+</div>
+
+<div class="estadio-item">
+<img src="Imagens/Estadios/Canadá/Toronto Stadium (BMO Field) - Toronto.jpg">
+<div><h3>BMO Field</h3><p>Toronto</p></div>
+</div>
+
+<h3>🇲🇽 México (3 estádios)</h3>
+
+<div class="estadio-item">
+<img src="Imagens/Estadios/México/Estádio Azteca.jpg">
+<div><h3>Azteca</h3><p>Cidade do México</p></div>
+</div>
+
+<div class="estadio-item">
+<img src="Imagens/Estadios/México/Estadio Monterrey (Estádio BBVA) – Monterrey.jpg">
+<div><h3>BBVA</h3><p>Monterrey</p></div>
+</div>
+
+<div class="estadio-item">
+<img src="Imagens/Estadios/México/Estadio Guadalajara (Estádio Akron) – Guadalajara.jpg">
+<div><h3>Akron</h3><p>Guadalajara</p></div>
+</div>
+
+<h3>🇺🇸 Estados Unidos (11 estádios)</h3>
+
+<div class="estadio-item">
+<img src="Imagens/Estadios/Estados Unidos/MetLife Stadium.jpg">
+<div><h3>MetLife</h3><p>Nova Jersey</p></div>
+</div>
+
+<div class="estadio-item">
+<img src="Imagens/Estadios/Estados Unidos/SoFi Stadium.jpg">
+<div><h3>SoFi</h3><p>Los Angeles</p></div>
+</div>
+
+<div class="estadio-item">
+<img src="Imagens/Estadios/Estados Unidos/Dallas Stadium (AT&T Stadium) – Arlington Dallas.jpg">
+<div><h3>AT&T</h3><p>Dallas</p></div>
+</div>
+
+<div class="estadio-item">
+<img src="Imagens/Estadios/Estados Unidos/Atlanta Stadium (Mercedes-Benz Stadium) – Atlanta.jpg">
+<div><h3>Mercedes-Benz</h3><p>Atlanta</p></div>
+</div>
+
+<div class="estadio-item">
+<img src="Imagens/Estadios/Estados Unidos/Houston Stadium (NRG Stadium) – Houston.jpg">
+<div><h3>NRG</h3><p>Houston</p></div>
+</div>
+
+<div class="estadio-item">
+<img src="Imagens/Estadios/Estados Unidos/San Francisco Bay Area Stadium (Levi's Stadium) – Santa Clara – São Francisco .jpg">
+<div><h3>Levi’s</h3><p>San Francisco</p></div>
+</div>
+
+<div class="estadio-item">
+<img src="Imagens/Estadios/Estados Unidos/Seattle Stadium (Lumen Field) – Seattle.jpg">
+<div><h3>Lumen Field</h3><p>Seattle</p></div>
+</div>
+
+<div class="estadio-item">
+<img src="Imagens/Estadios/Estados Unidos/Kansas City Stadium (Arrowhead Stadium) – Kansas City.jpg">
+<div><h3>Arrowhead</h3><p>Kansas City</p></div>
+</div>
+
+<div class="estadio-item">
+<img src="Imagens/Estadios/Estados Unidos/Boston Stadium (Gillette Stadium) – FoxboroughBoston.jpg">
+<div><h3>Gillette</h3><p>Boston</p></div>
+</div>
+
+<div class="estadio-item">
+<img src="Imagens/Estadios/Estados Unidos/Miami Stadium (Hard Rock Stadium) – Miami.jpg">
+<div><h3>Hard Rock</h3><p>Miami</p></div>
+</div>
+
+<div class="estadio-item">
+<img src="Imagens/Estadios/Estados Unidos/Philadelphia Stadium (Lincoln Financial Field) – Filadélfia.jpg">
+<div><h3>Lincoln</h3><p>Filadélfia</p></div>
+</div>
+
+</section>
+
+<!-- SELEÇÕES -->
+<section class="card" id="selecoes">
+<h2>Seleções Favoritas</h2>
+<img src="Imagens/Blog/Favoritas a ganhar a Copa do Mundo.png" class="banner">
+<p>Brasil, Argentina, França, Espanha e Inglaterra entre as favoritas ao título.</p>
+</section>
+
+<!-- JOGOS -->
+<section class="card" id="jogos">
+
+<h2>Jogos da Copa do Mundo 2026</h2>
+
+<div class="card">
+<h3>México 2 x 0 África do Sul</h3>
+<p>Estreia dominante do México com controle total da partida.</p>
+<div class="like-box">
+<button class="like-btn" onclick="like('j1')">👍 Like (<span id="like-j1">0</span>)</button>
+<button class="dislike-btn" onclick="dislike('j1')">👎 Dislike (<span id="dislike-j1">0</span>)</button>
+</div>
+</div>
+
+<div class="card">
+<h3>Coreia do Sul 2 x 1 Tchéquia</h3>
+<p>Virada emocionante com eficiência ofensiva da Coreia.</p>
+<div class="like-box">
+<button class="like-btn" onclick="like('j2')">👍 Like (<span id="like-j2">0</span>)</button>
+<button class="dislike-btn" onclick="dislike('j2')">👎 Dislike (<span id="dislike-j2">0</span>)</button>
+</div>
+</div>
+
+<div class="card">
+<h3>Canadá 1 x 1 Bósnia</h3>
+<p>Jogo equilibrado decidido nos detalhes até o final.</p>
+<div class="like-box">
+<button class="like-btn" onclick="like('j3')">👍 Like (<span id="like-j3">0</span>)</button>
+<button class="dislike-btn" onclick="dislike('j3')">👎 Dislike (<span id="dislike-j3">0</span>)</button>
+</div>
+</div>
+
+<div class="card">
+<h3>Estados Unidos 4 x 1 Paraguai</h3>
+<p>Atropelo americano com ataque muito eficiente.</p>
+<div class="like-box">
+<button class="like-btn" onclick="like('j4')">👍 Like (<span id="like-j4">0</span>)</button>
+<button class="dislike-btn" onclick="dislike('j4')">👎 Dislike (<span id="dislike-j4">0</span>)</button>
+</div>
+</div>
+
+<div class="card">
+<h3>Catar 1 x 1 Suíça</h3>
+<p>Empate justo em um jogo muito tático.</p>
+<div class="like-box">
+<button class="like-btn" onclick="like('j5')">👍 Like (<span id="like-j5">0</span>)</button>
+<button class="dislike-btn" onclick="dislike('j5')">👎 Dislike (<span id="dislike-j5">0</span>)</button>
+</div>
+</div>
+
+<div class="card">
+<h3>Brasil 1 x 1 Marrocos</h3>
+<p>Marrocos segura o Brasil com defesa sólida.</p>
+<div class="like-box">
+<button class="like-btn" onclick="like('j6')">👍 Like (<span id="like-j6">0</span>)</button>
+<button class="dislike-btn" onclick="dislike('j6')">👎 Dislike (<span id="dislike-j6">0</span>)</button>
+</div>
+</div>
+
+<div class="card">
+<h3>Haiti 0 x 1 Escócia</h3>
+<p>Vitória apertada decidida no segundo tempo.</p>
+<div class="like-box">
+<button class="like-btn" onclick="like('j7')">👍 Like (<span id="like-j7">0</span>)</button>
+<button class="dislike-btn" onclick="dislike('j7')">👎 Dislike (<span id="dislike-j7">0</span>)</button>
+</div>
+</div>
+
+<div class="card">
+<h3>Austrália 2 x 0 Turquia</h3>
+<p>Austrália eficiente e segura durante toda a partida.</p>
+<div class="like-box">
+<button class="like-btn" onclick="like('j8')">👍 Like (<span id="like-j8">0</span>)</button>
+<button class="dislike-btn" onclick="dislike('j8')">👎 Dislike (<span id="dislike-j8">0</span>)</button>
+</div>
+</div>
+
+<div class="card">
+<h3>Alemanha 7 x 1 Curaçao</h3>
+<p>Curaçao marcou seu primeiro gol em Copas, mas a Alemanha reagiu com força e goleou historicamente.</p>
+<div class="like-box">
+<button class="like-btn" onclick="like('j9')">👍 Like (<span id="like-j9">0</span>)</button>
+<button class="dislike-btn" onclick="dislike('j9')">👎 Dislike (<span id="dislike-j9">0</span>)</button>
+</div>
+</div>
+
+<div class="card">
+<h3>Holanda 2 x 2 Japão</h3>
+<p>Jogo intenso e equilibrado até o último minuto.</p>
+<div class="like-box">
+<button class="like-btn" onclick="like('j10')">👍 Like (<span id="like-j10">0</span>)</button>
+<button class="dislike-btn" onclick="dislike('j10')">👎 Dislike (<span id="dislike-j10">0</span>)</button>
+</div>
+</div>
+
+<div class="card">
+<h3>Costa do Marfim 1 x 0 Equador</h3>
+<p>Decisão em detalhe após jogo muito disputado.</p>
+<div class="like-box">
+<button class="like-btn" onclick="like('j11')">👍 Like (<span id="like-j11">0</span>)</button>
+<button class="dislike-btn" onclick="dislike('j11')">👎 Dislike (<span id="dislike-j11">0</span>)</button>
+</div>
+</div>
+
+<div class="card">
+<h3>Suécia 5 x 1 Tunísia</h3>
+<p>Domínio total da Suécia do início ao fim.</p>
+<div class="like-box">
+<button class="like-btn" onclick="like('j12')">👍 Like (<span id="like-j12">0</span>)</button>
+<button class="dislike-btn" onclick="dislike('j12')">👎 Dislike (<span id="dislike-j12">0</span>)</button>
+</div>
+</div>
+
+</section>
+
+</div>
+
+<footer>
+© 2026 - Feito por Pedro Terhorst Prates
+</footer>
+
+<script>
+
+let data = {};
+
+function init(id){
+if(!data[id]){
+data[id] = {like:0, dislike:0, status:null};
+}
+}
+
+function like(id){
+init(id);
+if(data[id].status === "like") return;
+if(data[id].status === "dislike") data[id].dislike--;
+data[id].like++;
+data[id].status = "like";
+update(id);
+}
+
+function dislike(id){
+init(id);
+if(data[id].status === "dislike") return;
+if(data[id].status === "like") data[id].like--;
+data[id].dislike++;
+data[id].status = "dislike";
+update(id);
+}
+
+function update(id){
+document.getElementById("like-" + id).innerText = data[id].like;
+document.getElementById("dislike-" + id).innerText = data[id].dislike;
+}
+
+</script>
+
+</body>
+</html>
